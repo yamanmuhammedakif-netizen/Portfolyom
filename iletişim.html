@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <title>İletişim - Muhammed Akif Yaman</title>
+    <link rel="stylesheet" href="stilimiz.css">
+</head>
+
+<body>
+            <nav>
+                <ul>
+                    <li><a href="anasayfa.html">Anasayfa</a></li>
+                    <li><a href="yazılarım.html">Yazılarım</a></li>
+                    <li><a href="iletişim.html" class="aktif">İletişim</a></li>
+                    <li><a href="https://github.com/yamanmuhammedakif-netizen" target="_blank">GitHub</a></li>
+                </ul>
+            </nav>
+
+            <main>
+                <div class="kutu-1">
+                    <h3>Bana ulaşın</h3>
+                    <h1>İletişim</h1>
+                    <p>Yazılarım hakkında soru sormak, proje önerisinde bulunmak
+                        veya geri bildirim paylaşmak için formu doldurabilirsiniz.
+                    </p>
+                </div>
+
+                    <div class="kutu-2">
+                        <h2>İletişim Bilgileri</h2>
+                        <hr>
+                        <div class="kucuk-kutu">
+                            <h4>AD SOYAD</h4>
+                            <p>Muhammed Akif Yaman</p>
+                        </div>
+                        <div class="kucuk-kutu">
+                            <h4>ÜNİVERSİTE &amp; BÖLÜM</h4>
+                            <p>İstanbul Medeniyet Üniversitesi - Bilgisayar Mühendisliği</p>
+                        </div>
+                        <div class="kucuk-kutu">
+                            <h4>E-posta</h4>
+                            <p><a href="mailto:yamanmuhammedakif@gmail.com">yamanmuhammedakif@gmail.com</a></p>
+                        </div>
+                        <div class="kucuk-kutu">
+                            <h4>GİTHUB</h4>
+                            <p><a href="https://github.com/yamanmuhammedakif-netizen"
+                                    target="_blank">github.com/yamanmuhammedakif-netizen</a></p>
+                        </div>
+                    </div>
+
+                        <div class="kutu-2">
+                            <h2>İletişim Formu</h2>
+                            <hr>
+                            <!-- onsubmit: Form geçerli şekilde (tüm required alanlar dolu ve e-posta doğruyken) gönderilince veya Enter'a basılınca çalışır -->
+                            <form id="iletisimFormu" onsubmit="mesajiGonder(event)">
+                                <div class="kucuk-kutu">
+                                    <!-- label: for ve id bağı sayesinde yazıya tıklayınca alttaki kutu otomatik seçilir ve ekran okuyucular kutuyu tanır -->
+                                    <label for="adSoyad">Adınız soyadınız</label>
+                                    <input type="text" id="adSoyad" name="adSoyad" required>
+                                </div>
+                                <div class="kucuk-kutu">
+                                    <label for="eposta">E-posta adresiniz</label>
+                                    <input type="email" id="eposta" name="eposta" required>
+                                </div>
+                                <div class="kucuk-kutu">
+                                    <label for="konu">Konunuzu belirtiniz</label>
+                                    <input type="text" id="konu" name="konu" required>
+                                </div>
+                                <div class="kucuk-kutu">
+                                    <label for="mesaj">Mesajınız</label>
+                                    <textarea id="mesaj" name="mesaj" rows="4" required></textarea>
+                                </div>
+                                <div class="kucuk-kutu">
+                                    <button type="submit" class="gonder-btn">Mesajı Gönder</button>
+                                </div>
+                            </form>
+
+                            <div id="onayKutusu" class="onay-kutusu">
+                                <p>Teşekkürler, mesajınız alınmıştır. En kısa sürede geri dönüş sağlanacaktır.</p>
+                            </div>
+                        </div>
+            </main>
+
+            <footer>
+                <p>2026 Muhammed Akif Yaman. Web Teknolojileri Dönem Ödevi</p>
+                <ul>
+                    <li><a href="anasayfa.html">Anasayfa</a></li>
+                    <li><a href="yazılarım.html">Yazılarım</a></li>
+                    <li><a href="iletişim.html">İletişim</a></li>
+                    <li><a href="https://github.com/yamanmuhammedakif-netizen" target="_blank">GitHub</a></li>
+                </ul>
+            </footer>
+
+    <script>
+            function mesajiGonder(event) {
+                /* preventDefault: Form gönderilince sayfanın yenilenmesini engeller (yenilenseydi onay kutusu kaybolurdu) */
+                event.preventDefault();
+                /* display = "block": Başta gizli (display: none) olan onay kutusunu görünür yapar */
+                document.getElementById("onayKutusu").style.display = "block";
+                /* reset: Gönderim sonrası form kutularının içini temizler */
+                document.getElementById("iletisimFormu").reset();
+            }
+    </script>
+</body>
+
+</html>

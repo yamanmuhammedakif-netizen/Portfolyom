@@ -1,0 +1,208 @@
+/* Genel Sayfa Ayarları */
+body {
+    background-color: rgb(28, 112, 83);
+    color: rgb(255, 255, 255);
+    font-family: Arial, sans-serif;
+    /* line-height: Satır aralığı — her satırın yüksekliği yazı boyutunun 1.6 katı olur, uzun yazılar rahat okunur */
+    line-height: 1.6;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Ortak Üst Menü (Navigation) */
+nav {
+    border: 3px solid grey;
+    background-color: darkblue;
+    /* padding: İki değerde ilki üst-alt (15px), ikincisi sağ-sol (20px) iç boşluktur */
+    padding: 15px 20px;
+    margin-bottom: 20px;
+}
+
+nav ul {
+    /* list-style: none -> Liste başındaki siyah noktaları (•) kaldırır */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    /* display: flex -> İçindeki kutuları esnek biçimde yan yana dizer */
+    display: flex;
+    /* flex-wrap: wrap -> Dar ekranda sığmayan kutuları sıkıştırmadan otomatik alt satıra indirir */
+    flex-wrap: wrap;
+    /* gap -> Sadece kutuların birbirleriyle arasına eşit boşluk koyar */
+    gap: 12px;
+}
+
+nav a {
+    color: rgb(255, 255, 255);
+    /* text-decoration: none -> Linklerin varsayılan alt çizgisini kaldırır */
+    text-decoration: none;
+    border: 2px solid lightblue;
+    background-color: navy;
+    padding: 8px 14px;
+    /* display: inline-block -> İçeriği kadar yer kaplayıp yan yana durabilen kutu gibi davranır */
+    display: inline-block;
+}
+
+/* :hover -> Fare üzerine geldiğinde çalışır; .aktif -> Açık olan sayfanın butonu hep vurgulu kalır */
+nav a:hover,
+nav a.aktif {
+    background-color: rgb(28, 112, 83);
+}
+
+/* Ana Kart / Kutu Tasarımı */
+.yazi-karti,
+.kutu-1,
+.kutu-2 {
+    border: 3px solid grey;
+    background-color: darkblue;
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.yazi-karti hr,
+.kutu-2 hr {
+    /* border: none -> Tarayıcının varsayılan 4 kenarlı gri hr çizgisini siler */
+    border: none;
+    /* border-top -> Sadece üst kenara çizgi çizer (hr çizgisinin kalınlık, tip ve rengini verir) */
+    border-top: 1px solid lightblue;
+    margin: 12px 0;
+}
+
+/* İç Kutular (İletişim ve Anasayfa Bağlantıları) */
+.kucuk-kutu {
+    border: 2px solid lightblue;
+    background-color: navy;
+    color: rgb(255, 255, 255);
+    padding: 15px;
+    margin-bottom: 12px;
+}
+
+.kucuk-kutu a {
+    color: lightblue;
+}
+
+/* Blog Etiketleri ve Yetenek Kutuları */
+.etiket,
+.meta-bilgi {
+    display: inline-block;
+    border: 2px solid lightblue;
+    background-color: navy;
+    color: rgb(255, 255, 255);
+    padding: 5px 12px;
+    margin-right: 8px;
+    margin-bottom: 10px;
+}
+
+.yetenekler {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.yetenek-kutusu {
+    border: 2px solid lightblue;
+    background-color: navy;
+    color: rgb(255, 255, 255);
+    padding: 10px 15px;
+}
+
+.yetenek-kutusu p {
+    margin: 0;
+}
+
+/* İletişim Formu Elemanları */
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid lightblue;
+    background-color: rgb(255, 255, 255);
+    color: #000000;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    /* box-sizing: border-box -> padding ve border'ı width: 100% içine dahil eder, kutu dışarı taşmaz */
+    box-sizing: border-box;
+}
+
+.gonder-btn {
+    background-color: rgb(28, 112, 83);
+    color: rgb(255, 255, 255);
+    border: 2px solid lightblue;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.gonder-btn:hover {
+    background-color: rgb(38, 140, 105);
+}
+
+.onay-kutusu {
+    /* display: none -> Elemanı sayfadan tamamen gizler (form gönderilince JavaScript ile block yapılır) */
+    display: none;
+    border: 2px solid lightgreen;
+    background-color: rgb(28, 112, 83);
+    color: rgb(255, 255, 255);
+    padding: 15px;
+    margin-top: 15px;
+}
+
+/* Profil Fotoğrafı */
+.profil-foto {
+    max-width: 1000px;
+    width: 100%;
+    height: auto;
+    /* border-radius -> Kenarlığın köşelerini yuvarlatır */
+    border-radius: 10px;
+    /* display: block -> margin: 20px auto ile ortalama sadece block elemanlarda çalışır */
+    display: block;
+    margin: 20px auto;
+}
+
+/* Alt Bilgi (Footer) */
+footer {
+    border: 3px solid grey;
+    background-color: darkblue;
+    color: rgb(255, 255, 255);
+    padding: 15px 20px;
+    margin-top: 25px;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+footer a {
+    color: lightblue;
+    /* text-decoration: none -> Normal dururken linkin altındaki çizgiyi kaldırır */
+    text-decoration: none;
+}
+
+/* :hover + underline -> Fare linkin üzerine geldiğinde altına çizgi çeker */
+footer a:hover {
+    text-decoration: underline;
+}
+
+
+footer a {
+    color: lightblue;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}

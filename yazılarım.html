@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <title>Blog Yazılarım - Muhammed Akif Yaman</title>
+    <link rel="stylesheet" href="stilimiz.css">
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li><a href="anasayfa.html">Anasayfa</a></li>
+            <li><a href="yazılarım.html" class="aktif">Yazılarım</a></li>
+            <li><a href="iletişim.html">İletişim</a></li>
+            <li><a href="https://github.com/yamanmuhammedakif-netizen" target="_blank">GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- sayfa başlık bölümü -->
+        <section class="yazi-karti">
+            <h5>Teknik Günlük &amp; Arşiv</h5>
+            <h1>Blog Yazılarım ve Teknik Notlar</h1>
+            <p>
+                Algoritmalar, sayısal fizik simülasyonları ve web geliştirme üzerine kaleme aldığım yazılar
+            </p>
+        </section>
+
+        <article class="yazi-karti">
+            <!-- etiket ve meta-bilgi: Konu ve durum/tarih rozetleri (CSS'te yan yana durmaları ve ileride ayrı renklendirilebilmeleri için iki ayrı sınıf) -->
+            <div class="etiket">&gt;C &amp; Algoritma</div>
+            <div class="meta-bilgi">Devam Ediyor</div>
+
+            <h2>C ile Conway's Game of Life Simülasyonu</h2>
+            <p>Henüz sadece algoritması kurulu olan John Conway tarafından
+                1970 yılında tasarlanan Game of Life,
+                basit başlangıç kurallarından karmaşık örüntülerin
+                nasıl doğduğunu gösteren harika bir hücresel otomat örneğidir.
+                C dilinde 9x9 boyutunda iki boyutlu bir matris tanımlayarak
+                her hücrenin etrafındaki 8 komşuyu tarayan bir döngü yapısı planladım.
+
+                Buradaki en kritik mühendislik detayı, mevcut nesli güncellerken
+                komşu sayımlarının bozulmaması için geçici bir ikinci matris (nextGrid[9][9]) kullanmaktır.
+                Kod yazma aşamasına finallerden sonra başlamayı düşünüyorum</p>
+        </article>
+
+        <article class="yazi-karti">
+            <div class="etiket">&gt;C &amp; Üniversite &amp; Web</div>
+            <div class="meta-bilgi">5 aralık 2026</div>
+
+            <h2>Semantik HTML5 ve Modern CSS Düzeni Üzerine Notlar</h2>
+            <!-- div ve a kod gibi çalışıp düzeni bozmasın diye &lt; ve &gt; kullandım -->
+            <p>
+                Bu websitesinin arayüz tasarım fikrini yapay zekadan aldım ancak kodunu kendim yazdım.
+                Yapay zekaya genel ne tarz bir şey istediğimi söyleyip uygulama kısmını vermesini istedim ve web
+                sitesinin kodlarını paylaşmaması için tembihledim.Uzun süre okunan kişisel blog sayfalarında göz
+                yorgunluğunu azaltmak için tam siyah yerine koyu lacivert tonlarında bir zemin ve yüksek kontrastlı
+                metin renkleri tercih ettim. Sayfa yerleşimini düzenli &lt;div&gt; blokları ve özel sınıf (class)
+                isimleriyle bölümlendirerek kurguladım; tüm bu kutuların arka planlarını, kenarlıklarını ve yazı tipi
+                stillerini ise harici bir CSS dosyasından tek merkezden yönettim.Diğer kısmına gelirsek
+                bağlantılar için &lt;a href=""&gt; yapısı kullandım.
+            </p>
+        </article>
+
+        <article class="yazi-karti">
+            <h2>Hakkımda özeti</h2>
+            <hr>
+            <h4>Muhammed Akif Yaman</h4>
+            <p>İstanbul Medeniyet Üniversitesi Bilgisayar Mühendisliği öğrencisi.
+                Algoritmalar, hesaplamalı fizik, matematiksel modelleme, sayısal simülasyonlar
+                ve eğitim teknolojileri üzerine projeler geliştiriyorum.
+            </p>
+        </article>
+
+        <article class="yazi-karti">
+            <h2>kategoriler</h2>
+            <hr>
+            <h3>Yer Verilen Projeler 2</h3>
+            <p>
+                C &amp; Programlama 1<br>
+                Üniversite &amp; Web 1
+            </p>
+        </article>
+
+        <article class="yazi-karti">
+            <h2>Teknik yetenekler</h2>
+            <hr>
+            <div class="yetenekler">
+                <div class="yetenek-kutusu">
+                    <p>C &amp; Programlama</p>
+                </div>
+                <div class="yetenek-kutusu">
+                    <p>HTML5</p>
+                </div>
+                <div class="yetenek-kutusu">
+                    <p>CSS3</p>
+                </div>
+                <div class="yetenek-kutusu">
+                    <p>Git &amp; Github</p>
+                </div>
+                <div class="yetenek-kutusu">
+                    <p>Matematik</p>
+                </div>
+                <div class="yetenek-kutusu">
+                    <p>Fizik</p>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p>2026 Muhammed Akif Yaman. Web Teknolojileri Dönem Ödevi</p>
+        <ul>
+            <li><a href="anasayfa.html">Anasayfa</a></li>
+            <li><a href="yazılarım.html">Yazılarım</a></li>
+            <li><a href="iletişim.html">İletişim</a></li>
+            <li><a href="https://github.com/yamanmuhammedakif-netizen" target="_blank">GitHub</a></li>
+        </ul>
+    </footer>
+</body>
+
+</html>
